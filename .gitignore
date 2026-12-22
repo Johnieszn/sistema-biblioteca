@@ -1,0 +1,6 @@
+
+# Executaveis
+*.exe
+
+# Configuracoes locais do VS Code
+.vscode/
